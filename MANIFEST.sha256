@@ -1,0 +1,16 @@
+# MANIFEST.sha256 — output/app 应用成果封版清单
+# 版本：界面 v1.3-masonry（数据层 v1.1-spec 未改动）｜ 重建时间：2026-12-17 21:57:03
+# 文件数：11（index.html + 7 个 data/*.json + 交付说明_v1.2.md + app_README.md + app_gate.md；不含本清单自身）
+# 总大小：11,308,598 B
+# 校验：cd output/app && grep -v "^#" MANIFEST.sha256 | sha256sum -c -
+a0e8553c9a4c9c1698e1f92eade5e7f5c0effbbecd9b6538b14398cb6dec38f4  index.html
+6d05373dda03fac9cd9cc9c68e62b9dde46b011eac8dfc098b748558ae9c19ba  data/persons_index.json
+1bcc8666c462682e6b9fa70d2fe8683a264c8fc68d0241ceb225706f51bd5c29  data/network_t1_sample.json
+ce8bc37d92b461e464c322bd23d61e094043365eaa3efeaccc900c5ae685329a  data/person_cards.json
+de80ac842752ca6b513d7073e27e609bdfe56c3eedc20f7e57f6667353765510  data/four_dim_sample.json
+16824cca0db396827497b0a5809430c0ccb848da3351ac215f827dc067e78448  data/dynasty_summary.json
+415955f96d91f032c61c0a714d0b5fa1b1900d22ffc31700a13d6056035e9556  data/genres_summary.json
+8b9b8515ea9e777e017c0771d33d3d6094b992c17419b6c8b9a97a6f89f8ac46  data/time_place_sample.json
+f77813f6a17fc3149d369f83a572318719e0170e5ebb2e70f35e7018a3d61743  交付说明_v1.2.md
+bae0469f01888c635496493e05a733374106dc3da963419ac485f57de1ff6967  app_README.md
+3b30bda4e27bb7e09962fe0abd26a161834c7d817bb56b113ca51b68052ec21e  app_gate.md
